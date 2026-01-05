@@ -1,0 +1,20 @@
+{
+    "data1": {
+        "actions": "Sale",
+        "brand": "Aigner",
+        "productType": "Duschgel",
+        "forWhom": "Weiblich"
+    },
+    "data2": {
+        "actions": "NEU",
+        "brand": "Amouage",
+        "productType": "Parfum",
+        "forWhom": "Unisex"
+    },
+    "data3": {
+        "actions": "Limitiert",
+        "brand": "Creed",
+        "productType": "Eau de Parfum",
+        "forWhom": "Männlich"
+    }
+}

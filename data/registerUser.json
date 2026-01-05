@@ -1,0 +1,16 @@
+{
+    "user1": {
+        "firstName": "Shagun",
+        "lastName": "Sharma",
+        "dob": "30.09.1999",
+        "gender": "m",
+        "password": "Xyz@456#"
+    },
+    "user2": {
+        "firstName": "Ravi",
+        "lastName": "Kumar",
+        "dob": "09.11.2005",
+        "gender": "m",
+        "password": "Xyz@987#"
+    }
+}

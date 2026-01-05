@@ -1,0 +1,10 @@
+{
+    "validCreds": {
+        "email": "test987@demo.com",
+        "password": "Xyz@456#"
+    },
+    "invalidCreds": {
+        "email": "abc@demo.com",
+        "password": "Xyz@987#"
+    }
+}
