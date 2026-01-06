@@ -28,6 +28,7 @@ export class DouglasPage extends Helpers {
     productLink: string = "a[data-testid='details-link']";
     clearAllFiltersButton: string = "//button[text()='Alle Filter löschen']";
     productBrandName: string = "[class*='top-brand']";
+    closeButton: string = '[data-testid="close-button"]';
 
     constructor(page: Page) {
         super(page);
@@ -42,11 +43,11 @@ export class DouglasPage extends Helpers {
     }
 
     filterCheckbox(filterName: string) {
-        return `//div[div[text()='${filterName}']]/preceding-sibling::span`;
+        return `//input[@type='checkbox' and @id='${filterName}']`;
     }
 
     selectedFilter(filterName: string) {
-        return `//button[contains(@class, 'selected') and text()='${filterName}']`;
+        return `//button[contains(@class, 'selected') and normalize-space()='${filterName}']`;
     }
 
     genderRadioButton(gender: string) {
@@ -70,6 +71,7 @@ export class DouglasPage extends Helpers {
             console.log('search box is not displayed');
         }
         await this.click(this.filterCheckbox(subFilterName));
+        await this.click(this.closeButton);
         await this.waitForDisplayed(this.selectedFilter(subFilterName));
     }
 
